@@ -1,0 +1,12 @@
+{
+  "name": "Avax Bridge",
+  "short_name": "Avax Bridge",
+  "description": "Move assets between Ethereum and the Avalanche C-Chain.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "en",
+  "background_color": "#0a0e14",
+  "theme_color": "#0a0e14",
+  "icons": [{ "src": "avax.png", "sizes": "any", "type": "image/png", "purpose": "any" }]
+}

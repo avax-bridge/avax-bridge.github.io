@@ -1,0 +1,23 @@
+# Avax Bridge — Bridge Assets to Avalanche Reference
+
+> Move assets between Ethereum and the Avalanche C-Chain — the fast, EVM-compatible home of Avalanche DeFi.
+
+## Key Facts
+- Action: bridging moves assets between another chain (usually Ethereum) and the Avalanche C-Chain
+- Avalanche C-Chain: EVM-compatible, chain ID 43114, gas paid in AVAX
+- Custody: non-custodial — your wallet signs each step
+- Costs: source-chain gas + bridge fee + destination gas (AVAX)
+- Assets: ETH, USDC, USDT, wrapped BTC and other ERC-20s depending on the bridge
+
+## Internal Sections & App Navigation
+- [What is Avax Bridge?](#what)
+- [How bridging works](#how)
+- [Avalanche C-Chain & networks](#cchain)
+- [Assets you can bridge](#assets)
+- [Fees, gas & time](#fees)
+- [Is bridging safe?](#safety)
+- [FAQ](#faq)
+- [Open Avax Bridge App](dashboard/index.html)
+
+## Disclaimer
+Independent page. Not affiliated with Avalanche, Ava Labs or any bridge. Not financial advice.
